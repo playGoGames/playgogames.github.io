@@ -9,7 +9,7 @@ description: "PLAYGO GAMES Privacy Policy — what information we collect, how w
   <div class="wrap">
     <p class="eyebrow">PLAYGO GAMES</p>
     <h1>Privacy Policy</h1>
-    <p class="legal-date">Last updated: 11 November 2026</p>
+    <p class="legal-date">Last updated: 15 November 2026</p>
 
     <p>This Privacy Policy explains what information <strong>{{ site.legalName }}</strong> (“we”, “us”, or “our”), a sole proprietorship registered in the Republic of Korea, collects when you play our games and use our website, what we do with it, and who we share it with.</p>
     <p>It applies to every game we publish on the App Store and Google Play, including any game released after the date above, and to this website at <a href="{{ site.url }}">{{ site.url }}</a>. Together these are referred to as the “Games” and the “Site”. Our <a href="/terms/">Terms of Service</a> cover the rules for using the Games.</p>
@@ -22,7 +22,8 @@ description: "PLAYGO GAMES Privacy Policy — what information we collect, how w
       <li>(i) information about your mobile device, such as make, model, operating system version, language, time zone, country, and your device’s advertising identifier;</li>
       <li>(ii) information about how you use the Game, such as which features you open, session length, in-game progress events, and whether you interacted with a notification;</li>
       <li>(iii) diagnostic information, including crash reports, error logs, and performance data;</li>
-      <li>(iv) your IP address, which is also used to infer your approximate location at country or region level. We do not collect precise GPS location.</li>
+      <li>(iv) your IP address, which is also used to infer your approximate location at country or region level. We do not collect precise GPS location;</li>
+      <li>(v) if you choose to receive notifications, a push notification token for your device and the notification topics you are subscribed to (for example, new-episode announcements in your language).</li>
     </ul>
 
     <p><strong>Game progress and account information</strong>, in those Games that offer a cloud save or sign-in feature:</p>
@@ -34,7 +35,7 @@ description: "PLAYGO GAMES Privacy Policy — what information we collect, how w
 
     <p><strong>Information you give us directly</strong>, such as the content of an email you send to our contact address, including your email address and anything you choose to tell us about your device or your problem.</p>
 
-    <p><strong>Purchase information.</strong> When you make an in-app purchase, Apple or Google processes the payment and tells us that a purchase was completed so we can deliver the item or unlock the content. <strong>We never receive or store your payment card details.</strong></p>
+    <p><strong>Purchase information.</strong> When you make an in-app purchase, Apple or Google processes the payment and tells us that a purchase was completed so we can deliver the item or unlock the content. We also record which item was purchased and its price, so that we can understand purchases in aggregate and measure our advertising. <strong>We never receive or store your payment card details.</strong></p>
 
     <h2>2. How we use this information</h2>
     <ul>
@@ -42,6 +43,8 @@ description: "PLAYGO GAMES Privacy Policy — what information we collect, how w
       <li>To find and fix bugs and crashes, and to improve game balance and performance;</li>
       <li>To understand in aggregate how our Games are played, so we can decide what to build next;</li>
       <li>To show advertising in the Games, including, where permitted and where you have not opted out, advertising selected for you based on your interests;</li>
+      <li>To send you notifications you have asked for, such as an announcement when a new episode is released;</li>
+      <li>To measure how well our own advertising works, for example whether an ad for one of our Games led to an install, a completed chapter, or a purchase;</li>
       <li>To answer your support requests;</li>
       <li>To detect and prevent cheating, fraud, and abuse;</li>
       <li>To comply with our legal obligations.</li>
@@ -50,19 +53,21 @@ description: "PLAYGO GAMES Privacy Policy — what information we collect, how w
     <h2>3. Service providers we share information with</h2>
     <p>We do not sell your personal information. We do share it with the service providers we rely on to operate the Games. The main ones are:</p>
     <ul>
-      <li><strong>Google Firebase</strong> (Google LLC) — used in many of our Games for analytics, crash reporting, and, in some Games, cloud storage of game progress and account identifiers. Google acts as our data processor for these services. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a>.</li>
+      <li><strong>Google Firebase</strong> (Google LLC) — used in many of our Games for analytics, crash reporting, push notifications (Firebase Cloud Messaging), and, in some Games, cloud storage of game progress and account identifiers. Google acts as our data processor for these services. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a>.</li>
       <li><strong>Google AdMob and AppLovin MAX</strong> — used to select, deliver, and measure the ads shown in our Games. AppLovin MAX is a mediation service, which means an ad may be filled by one of a number of participating advertising networks. Those networks receive your device’s advertising identifier and IP address. The authorised sellers for our Games are listed at <a href="{{ site.url }}/app-ads.txt">{{ site.url }}/app-ads.txt</a>. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> and the <a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin Privacy Policy</a>.</li>
+      <li><strong>Google Ads</strong> (Google LLC) — when we advertise our Games, we link Google Analytics for Firebase to Google Ads to measure which campaigns lead to installs, in-game milestones, and purchases. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</li>
       <li><strong>Apple and Google</strong>, as the operators of the App Store and Google Play, which process purchases and provide store-level services such as Google Play Games sign-in.</li>
     </ul>
     <p>We may also disclose information where we are required to by law, to enforce our <a href="/terms/">Terms of Service</a>, or to protect the rights and safety of our users or of our company.</p>
 
-    <h2>4. Advertising and your choices</h2>
+    <h2>4. Advertising, notifications and your choices</h2>
     <p>Our Games are supported by advertising. Advertising networks may use your device’s advertising identifier to show you ads selected for your interests and to measure how ads perform. You can limit this at any time from your device:</p>
     <ul>
       <li><strong>Android:</strong> Settings → Google → Ads → Delete advertising ID, or Opt out of Ads Personalisation.</li>
       <li><strong>iOS:</strong> Settings → Privacy &amp; Security → Tracking, and turn off Allow Apps to Request to Track.</li>
     </ul>
     <p>Opting out does not remove advertising from the Games. It means the ads you see are less likely to be based on your interests. Some of our Games also offer a purchase that removes advertising; others do not.</p>
+    <p><strong>Notifications:</strong> we only send push notifications if you turn them on in the Game and allow them on your device. You can turn them off at any time in your device settings (iOS: Settings → Notifications → the Game; Android: Settings → Apps → the Game → Notifications).</p>
 
     <h2>5. Where your information is stored</h2>
     <p>We are based in the Republic of Korea. The service providers listed in section 3 operate servers in a number of countries, which means your information may be stored or processed outside the country where you live, including in the United States. Where this involves a transfer of personal data out of the European Economic Area or the United Kingdom, our providers rely on transfer mechanisms approved under applicable law, such as the European Commission’s standard contractual clauses.</p>
